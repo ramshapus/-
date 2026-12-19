@@ -2,159 +2,297 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#100817">
-<title>رمشة بلس | توقف مؤقت</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#191817">
+  <meta name="description" content="مطلب بلس - موعد الافتتاح 1 يناير 2027">
+  <title>مطلب بلس | قريباً</title>
 
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-body {
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-  font-family: Tahoma, Arial, sans-serif;
-  background:
-    radial-gradient(circle at center, #49206d 0%, transparent 55%),
-    linear-gradient(145deg, #050507, #180b22, #080609);
-  color: white;
-}
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+      font-family: Tahoma, Arial, sans-serif;
+      color: #f2f0ec;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 10%, rgba(196,154,104,.15), transparent 45%),
+        linear-gradient(145deg, #242321, #141413);
+    }
 
-.container {
-  width: 100%;
-  max-width: 600px;
-  text-align: center;
-  padding: 45px 25px;
-  border-radius: 25px;
-  background: rgba(15, 10, 20, 0.88);
-  border: 1px solid rgba(175, 100, 230, 0.35);
-  box-shadow: 0 0 55px rgba(139, 53, 214, 0.22);
-}
+    .container {
+      width: 100%;
+      max-width: 760px;
+      margin: auto;
+    }
 
-.logo {
-  width: 145px;
-  height: 145px;
-  object-fit: contain;
-  margin-bottom: 22px;
-  border-radius: 22px;
-}
+    .logo {
+      width: min(390px, 90%);
+      height: auto;
+      display: block;
+      margin: 0 auto 25px;
+      border-radius: 16px;
+      filter: drop-shadow(0 15px 30px rgba(0,0,0,.4));
+    }
 
-.brand {
-  font-size: 34px;
-  font-weight: 900;
-  margin-bottom: 30px;
-  color: white;
-}
+    .badge {
+      display: inline-block;
+      padding: 9px 20px;
+      margin-bottom: 20px;
+      border: 1px solid rgba(196,154,104,.35);
+      border-radius: 30px;
+      color: #d8b995;
+      background: rgba(196,154,104,.08);
+      font-size: 14px;
+    }
 
-h1 {
-  font-size: clamp(25px, 6vw, 38px);
-  line-height: 1.6;
-  font-weight: 900;
-  color: white;
-  margin-bottom: 12px;
-}
+    h1 {
+      font-size: clamp(29px, 6vw, 45px);
+      font-weight: 900;
+      margin-bottom: 15px;
+      line-height: 1.5;
+    }
 
-.duration {
-  display: inline-block;
-  padding: 9px 23px;
-  margin-bottom: 25px;
-  border-radius: 30px;
-  color: #d7aaff;
-  background: rgba(139, 53, 214, 0.18);
-  border: 1px solid #7436a0;
-  font-weight: bold;
-  font-size: 18px;
-}
+    h1 span {
+      background: linear-gradient(90deg, #d6d5d2, #c49a68);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
 
-.description {
-  color: #ded3e8;
-  font-size: 17px;
-  line-height: 2;
-  margin-bottom: 28px;
-}
+    .description {
+      color: #aaa49c;
+      font-size: 16px;
+      line-height: 2;
+      margin-bottom: 25px;
+    }
 
-.contact-title {
-  font-weight: 900;
-  font-size: 17px;
-  margin-bottom: 18px;
-}
+    .launch-date {
+      color: #d8b995;
+      font-size: 21px;
+      font-weight: bold;
+      margin-bottom: 25px;
+    }
 
-.whatsapp {
-  display: inline-block;
-  padding: 16px 30px;
-  border-radius: 14px;
-  text-decoration: none;
-  color: white;
-  font-size: 18px;
-  font-weight: 900;
-  background: linear-gradient(110deg, #7025b5, #a34de5);
-  box-shadow: 0 8px 25px rgba(139, 53, 214, 0.3);
-  transition: 0.3s;
-}
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      max-width: 680px;
+      margin: auto;
+    }
 
-.whatsapp:hover {
-  transform: translateY(-3px);
-  filter: brightness(1.15);
-}
+    .time-box {
+      padding: 20px 8px;
+      border: 1px solid rgba(196,154,104,.25);
+      border-radius: 17px;
+      background: linear-gradient(
+        145deg,
+        rgba(196,154,104,.10),
+        rgba(255,255,255,.025)
+      ), #242321;
+      box-shadow: 0 10px 30px rgba(0,0,0,.2);
+    }
 
-.footer {
-  margin-top: 32px;
-  color: #ad9bb9;
-  font-size: 14px;
-  font-weight: bold;
-  line-height: 2;
-}
+    .number {
+      display: block;
+      color: #e6d5c1;
+      font-size: clamp(25px, 5vw, 38px);
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+    }
 
-</style>
+    .label {
+      display: block;
+      color: #aaa49c;
+      font-size: 13px;
+      margin-top: 9px;
+    }
+
+    .footer {
+      margin-top: 35px;
+      color: #827c74;
+      font-size: 12px;
+    }
+
+    @media (max-width: 520px) {
+      .countdown {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+
+      .time-box:last-child {
+        grid-column: 1 / -1;
+      }
+
+      .time-box {
+        padding: 16px 8px;
+      }
+
+      .logo {
+        width: min(330px, 95%);
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<div class="container">
+  <main class="container">
 
-  <!-- شعار رمشة بلس -->
-  <img src="IMG_1574.jpeg" class="logo" alt="رمشة بلس">
+    <img
+      src="logo.jpg"
+      alt="شعار مطلب بلس"
+      class="logo"
+    >
 
-  <div class="brand">رمشة بلس</div>
+    <div class="badge">
+      استعدوا — البداية اقتربت
+    </div>
 
-  <h1>
-    المتجر متوقف عن استقبال الطلبات
-  </h1>
+    <h1>
+      قريباً افتتاح <span>مطلب بلس</span>
+    </h1>
 
-  <div class="duration">
-    لمدة محدودة
-  </div>
+    <p class="description">
+      نستعد لانطلاقة جديدة بهوية مختلفة وتجربة مميزة
+    </p>
 
-  <p class="description">
-    نعتذر لكم، توقفنا مؤقتًا لأسباب خاصة.<br>
-    ونعدكم بالعودة بإذن الله بمميزات أقوى<br>
-    ومنتجات وخدمات أفضل تليق بثقتكم.
-  </p>
+    <div class="launch-date">
+      موعد الافتتاح<br>
+      1 يناير 2027
+    </div>
 
-  <div class="contact-title">
-    لأي استفسار يرجى التواصل معنا عبر واتساب
-  </div>
+    <section class="countdown">
 
-  <a class="whatsapp"
-     href="https://wa.me/966501286453"
-     target="_blank"
-     rel="noopener">
-    التواصل عبر واتساب
-  </a>
+      <div class="time-box">
+        <span class="number" id="months">00</span>
+        <span class="label">شهر</span>
+      </div>
 
-  <div class="footer">
-    الغياب مؤقت والعودة بإذن الله أقوى 🤍<br>
-    شكرًا لثقتكم ومحبتكم
-  </div>
+      <div class="time-box">
+        <span class="number" id="days">00</span>
+        <span class="label">يوم</span>
+      </div>
 
-</div>
+      <div class="time-box">
+        <span class="number" id="hours">00</span>
+        <span class="label">ساعة</span>
+      </div>
+
+      <div class="time-box">
+        <span class="number" id="minutes">00</span>
+        <span class="label">دقيقة</span>
+      </div>
+
+      <div class="time-box">
+        <span class="number" id="seconds">00</span>
+        <span class="label">ثانية</span>
+      </div>
+
+    </section>
+
+    <div class="footer">
+      مطلب بلس © 2027
+    </div>
+
+  </main>
+
+  <script>
+    // موعد الافتتاح: 1 يناير 2027 الساعة 12 منتصف الليل
+    const launchDate = new Date(2027, 0, 1, 0, 0, 0);
+
+    const elements = {
+      months: document.getElementById("months"),
+      days: document.getElementById("days"),
+      hours: document.getElementById("hours"),
+      minutes: document.getElementById("minutes"),
+      seconds: document.getElementById("seconds")
+    };
+
+    function pad(number) {
+      return String(number).padStart(2, "0");
+    }
+
+    function addMonths(date, months) {
+      const result = new Date(date);
+      const day = result.getDate();
+
+      result.setDate(1);
+      result.setMonth(result.getMonth() + months);
+
+      const lastDay = new Date(
+        result.getFullYear(),
+        result.getMonth() + 1,
+        0
+      ).getDate();
+
+      result.setDate(Math.min(day, lastDay));
+      return result;
+    }
+
+    function updateCountdown() {
+      const now = new Date();
+
+      if (now >= launchDate) {
+        Object.values(elements).forEach(el => el.textContent = "00");
+
+        document.querySelector(".badge").textContent =
+          "حياكم الله في مطلب بلس";
+
+        document.querySelector("h1").innerHTML =
+          'بدأت انطلاقة <span>مطلب بلس</span>';
+
+        document.querySelector(".description").textContent =
+          "أهلاً وسهلاً بكم في مطلب بلس";
+
+        return;
+      }
+
+      let months = 0;
+      let cursor = new Date(now);
+
+      while (addMonths(cursor, 1) <= launchDate) {
+        cursor = addMonths(cursor, 1);
+        months++;
+      }
+
+      let remaining = launchDate.getTime() - cursor.getTime();
+
+      const dayMs = 24 * 60 * 60 * 1000;
+      const hourMs = 60 * 60 * 1000;
+      const minuteMs = 60 * 1000;
+
+      const days = Math.floor(remaining / dayMs);
+      remaining %= dayMs;
+
+      const hours = Math.floor(remaining / hourMs);
+      remaining %= hourMs;
+
+      const minutes = Math.floor(remaining / minuteMs);
+      remaining %= minuteMs;
+
+      const seconds = Math.floor(remaining / 1000);
+
+      elements.months.textContent = pad(months);
+      elements.days.textContent = pad(days);
+      elements.hours.textContent = pad(hours);
+      elements.minutes.textContent = pad(minutes);
+      elements.seconds.textContent = pad(seconds);
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
 
 </body>
 </html>
