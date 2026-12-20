@@ -2,296 +2,302 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#191817">
-  <meta name="description" content="مطلب بلس - موعد الافتتاح 1 يناير 2027">
-  <title>مطلب بلس | قريباً</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#191817">
+<title>مطلب بلس | قريباً</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 25px;
-      font-family: Tahoma, Arial, sans-serif;
-      color: #f2f0ec;
-      text-align: center;
-      background:
-        radial-gradient(ellipse at 50% 10%, rgba(196,154,104,.15), transparent 45%),
-        linear-gradient(145deg, #242321, #141413);
-    }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #f2f0ec;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 10%, rgba(196,154,104,.15), transparent 45%),
+    linear-gradient(145deg, #242321, #141413);
+}
 
-    .container {
-      width: 100%;
-      max-width: 760px;
-      margin: auto;
-    }
+.container {
+  width: 100%;
+  max-width: 760px;
+  margin: auto;
+}
 
-    .logo {
-      width: min(390px, 90%);
-      height: auto;
-      display: block;
-      margin: 0 auto 25px;
-      border-radius: 16px;
-      filter: drop-shadow(0 15px 30px rgba(0,0,0,.4));
-    }
+.logo {
+  width: min(390px, 90%);
+  height: auto;
+  display: block;
+  margin: 0 auto 25px;
+  border-radius: 16px;
+  filter: drop-shadow(0 15px 30px rgba(0,0,0,.4));
+}
 
-    .badge {
-      display: inline-block;
-      padding: 9px 20px;
-      margin-bottom: 20px;
-      border: 1px solid rgba(196,154,104,.35);
-      border-radius: 30px;
-      color: #d8b995;
-      background: rgba(196,154,104,.08);
-      font-size: 14px;
-    }
+.badge {
+  display: inline-block;
+  padding: 9px 20px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(196,154,104,.35);
+  border-radius: 30px;
+  color: #d8b995;
+  background: rgba(196,154,104,.08);
+  font-size: 14px;
+}
 
-    h1 {
-      font-size: clamp(29px, 6vw, 45px);
-      font-weight: 900;
-      margin-bottom: 15px;
-      line-height: 1.5;
-    }
+h1 {
+  font-size: clamp(29px, 6vw, 45px);
+  font-weight: 900;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
 
-    h1 span {
-      background: linear-gradient(90deg, #d6d5d2, #c49a68);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
+h1 span {
+  background: linear-gradient(90deg, #d6d5d2, #c49a68);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
 
-    .description {
-      color: #aaa49c;
-      font-size: 16px;
-      line-height: 2;
-      margin-bottom: 25px;
-    }
+.description {
+  color: #aaa49c;
+  font-size: 16px;
+  line-height: 2;
+  margin-bottom: 25px;
+}
 
-    .launch-date {
-      color: #d8b995;
-      font-size: 21px;
-      font-weight: bold;
-      margin-bottom: 25px;
-    }
+.launch-date {
+  color: #d8b995;
+  font-size: 21px;
+  font-weight: bold;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
 
-    .countdown {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 12px;
-      max-width: 680px;
-      margin: auto;
-    }
+.countdown {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 700px;
+  margin: 30px auto;
+}
 
-    .time-box {
-      padding: 20px 8px;
-      border: 1px solid rgba(196,154,104,.25);
-      border-radius: 17px;
-      background: linear-gradient(
-        145deg,
-        rgba(196,154,104,.10),
-        rgba(255,255,255,.025)
-      ), #242321;
-      box-shadow: 0 10px 30px rgba(0,0,0,.2);
-    }
+.time-box {
+  flex: 1;
+  min-width: 105px;
+  padding: 19px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #242321;
+  border: 1px solid rgba(196,154,104,.3);
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(0,0,0,.2);
+}
 
-    .number {
-      display: block;
-      color: #e6d5c1;
-      font-size: clamp(25px, 5vw, 38px);
-      font-weight: 900;
-      font-variant-numeric: tabular-nums;
-    }
+.label {
+  color: #c49a68;
+  font-size: 14px;
+  font-weight: bold;
+}
 
-    .label {
-      display: block;
-      color: #aaa49c;
-      font-size: 13px;
-      margin-top: 9px;
-    }
+.number {
+  color: #e6d5c1;
+  font-size: 34px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
 
-    .footer {
-      margin-top: 35px;
-      color: #827c74;
-      font-size: 12px;
-    }
+.footer {
+  margin-top: 35px;
+  color: #827c74;
+  font-size: 12px;
+}
 
-    @media (max-width: 520px) {
-      .countdown {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
-      }
+@media (max-width: 600px) {
+  .countdown {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
 
-      .time-box:last-child {
-        grid-column: 1 / -1;
-      }
+  .time-box:last-child {
+    grid-column: 1 / -1;
+  }
 
-      .time-box {
-        padding: 16px 8px;
-      }
+  .time-box {
+    min-width: 0;
+    padding: 17px 8px;
+  }
 
-      .logo {
-        width: min(330px, 95%);
-      }
-    }
-  </style>
+  .number {
+    font-size: 30px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <main class="container">
+<main class="container">
 
-    <img
-  src="45FE3981-5AB8-4240-9C20-F862BBF76CF0.JPEG"
-  alt="شعار مطلب بلس"
-  class="logo"
->
-    <div class="badge">
-      استعدوا — البداية اقتربت
+  <img
+    src="45FE3981-5AB8-4240-9C20-F862BBF76CF0.JPEG"
+    alt="شعار مطلب بلس"
+    class="logo"
+  >
+
+  <div class="badge">
+    استعدوا — البداية اقتربت
+  </div>
+
+  <h1>
+    قريباً افتتاح <span>مطلب بلس</span>
+  </h1>
+
+  <p class="description">
+    نستعد لانطلاقة جديدة بهوية مختلفة وتجربة مميزة
+  </p>
+
+  <div class="launch-date">
+    موعد الافتتاح<br>
+    1 يناير 2027
+  </div>
+
+  <section class="countdown">
+
+    <div class="time-box">
+      <span class="label">الشهور</span>
+      <span class="number" id="months">00</span>
     </div>
 
-    <h1>
-      قريباً افتتاح <span>مطلب بلس</span>
-    </h1>
-
-    <p class="description">
-      نستعد لانطلاقة جديدة بهوية مختلفة وتجربة مميزة
-    </p>
-
-    <div class="launch-date">
-      موعد الافتتاح<br>
-      1 يناير 2027
+    <div class="time-box">
+      <span class="label">الأيام</span>
+      <span class="number" id="days">00</span>
     </div>
 
-    <section class="countdown">
-
-      <div class="time-box">
-        <span class="number" id="months">00</span>
-        <span class="label">شهر</span>
-      </div>
-
-      <div class="time-box">
-        <span class="number" id="days">00</span>
-        <span class="label">يوم</span>
-      </div>
-
-      <div class="time-box">
-        <span class="number" id="hours">00</span>
-        <span class="label">ساعة</span>
-      </div>
-
-      <div class="time-box">
-        <span class="number" id="minutes">00</span>
-        <span class="label">دقيقة</span>
-      </div>
-
-      <div class="time-box">
-        <span class="number" id="seconds">00</span>
-        <span class="label">ثانية</span>
-      </div>
-
-    </section>
-
-    <div class="footer">
-      مطلب بلس © 2027
+    <div class="time-box">
+      <span class="label">الساعات</span>
+      <span class="number" id="hours">00</span>
     </div>
 
-  </main>
+    <div class="time-box">
+      <span class="label">الدقائق</span>
+      <span class="number" id="minutes">00</span>
+    </div>
 
-  <script>
-    // موعد الافتتاح: 1 يناير 2027 الساعة 12 منتصف الليل
-    const launchDate = new Date(2027, 0, 1, 0, 0, 0);
+    <div class="time-box">
+      <span class="label">الثواني</span>
+      <span class="number" id="seconds">00</span>
+    </div>
 
-    const elements = {
-      months: document.getElementById("months"),
-      days: document.getElementById("days"),
-      hours: document.getElementById("hours"),
-      minutes: document.getElementById("minutes"),
-      seconds: document.getElementById("seconds")
-    };
+  </section>
 
-    function pad(number) {
-      return String(number).padStart(2, "0");
-    }
+  <div class="footer">
+    مطلب بلس © 2027
+  </div>
 
-    function addMonths(date, months) {
-      const result = new Date(date);
-      const day = result.getDate();
+</main>
 
-      result.setDate(1);
-      result.setMonth(result.getMonth() + months);
+<script>
+const launchDate = new Date(2027, 0, 1, 0, 0, 0);
 
-      const lastDay = new Date(
-        result.getFullYear(),
-        result.getMonth() + 1,
-        0
-      ).getDate();
+const elements = {
+  months: document.getElementById("months"),
+  days: document.getElementById("days"),
+  hours: document.getElementById("hours"),
+  minutes: document.getElementById("minutes"),
+  seconds: document.getElementById("seconds")
+};
 
-      result.setDate(Math.min(day, lastDay));
-      return result;
-    }
+function pad(number) {
+  return String(number).padStart(2, "0");
+}
 
-    function updateCountdown() {
-      const now = new Date();
+function addMonths(date, amount) {
+  const result = new Date(date);
+  const day = result.getDate();
 
-      if (now >= launchDate) {
-        Object.values(elements).forEach(el => el.textContent = "00");
+  result.setDate(1);
+  result.setMonth(result.getMonth() + amount);
 
-        document.querySelector(".badge").textContent =
-          "حياكم الله في مطلب بلس";
+  const lastDay = new Date(
+    result.getFullYear(),
+    result.getMonth() + 1,
+    0
+  ).getDate();
 
-        document.querySelector("h1").innerHTML =
-          'بدأت انطلاقة <span>مطلب بلس</span>';
+  result.setDate(Math.min(day, lastDay));
+  return result;
+}
 
-        document.querySelector(".description").textContent =
-          "أهلاً وسهلاً بكم في مطلب بلس";
+function updateCountdown() {
+  const now = new Date();
 
-        return;
-      }
+  if (now >= launchDate) {
+    Object.values(elements).forEach(el => {
+      el.textContent = "00";
+    });
 
-      let months = 0;
-      let cursor = new Date(now);
+    document.querySelector(".badge").textContent =
+      "حياكم الله في مطلب بلس";
 
-      while (addMonths(cursor, 1) <= launchDate) {
-        cursor = addMonths(cursor, 1);
-        months++;
-      }
+    document.querySelector("h1").innerHTML =
+      'بدأت انطلاقة <span>مطلب بلس</span>';
 
-      let remaining = launchDate.getTime() - cursor.getTime();
+    document.querySelector(".description").textContent =
+      "أهلاً وسهلاً بكم في مطلب بلس";
 
-      const dayMs = 24 * 60 * 60 * 1000;
-      const hourMs = 60 * 60 * 1000;
-      const minuteMs = 60 * 1000;
+    return;
+  }
 
-      const days = Math.floor(remaining / dayMs);
-      remaining %= dayMs;
+  let months = 0;
+  let cursor = new Date(now);
 
-      const hours = Math.floor(remaining / hourMs);
-      remaining %= hourMs;
+  while (addMonths(cursor, 1) <= launchDate) {
+    cursor = addMonths(cursor, 1);
+    months++;
+  }
 
-      const minutes = Math.floor(remaining / minuteMs);
-      remaining %= minuteMs;
+  let remaining = launchDate.getTime() - cursor.getTime();
 
-      const seconds = Math.floor(remaining / 1000);
+  const dayMs = 86400000;
+  const hourMs = 3600000;
+  const minuteMs = 60000;
 
-      elements.months.textContent = pad(months);
-      elements.days.textContent = pad(days);
-      elements.hours.textContent = pad(hours);
-      elements.minutes.textContent = pad(minutes);
-      elements.seconds.textContent = pad(seconds);
-    }
+  const days = Math.floor(remaining / dayMs);
+  remaining %= dayMs;
 
-    updateCountdown();
-    setInterval(updateCountdown, 1000);
-  </script>
+  const hours = Math.floor(remaining / hourMs);
+  remaining %= hourMs;
+
+  const minutes = Math.floor(remaining / minuteMs);
+  remaining %= minuteMs;
+
+  const seconds = Math.floor(remaining / 1000);
+
+  elements.months.textContent = pad(months);
+  elements.days.textContent = pad(days);
+  elements.hours.textContent = pad(hours);
+  elements.minutes.textContent = pad(minutes);
+  elements.seconds.textContent = pad(seconds);
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+</script>
 
 </body>
 </html>
